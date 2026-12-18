@@ -1,0 +1,8 @@
+{
+    "re": "/(?:^hofer(\\s|$)|^spar(\\s+(gourmet|express|supermarkt|markt|natur\\s*pur))?(\\s|$)|^euro\\s*-?\\s*spar\\b|^inter\\s*-?\\s*spar\\b|^billa\\b(?!\\s*plus)|^(billa\\s*plus|merkur)\\b|^lidl\\b|^penny\\b|^m\\s*-?\\s*preis\\b|^t\\s*(&|und)\\s*g\\b|^unimarkt\\b|^norma\\b|^sutterl(ü|ue)ty\\b|^nah\\s*(&|und|\\+)\\s*frisch\\b|^adeg\\b|^maxi\\s*markt\\b|^metro(\\s|$)|^transgourmet\\b|^wedl\\b|^kastner\\b(?!\\s*(&|und)\\s*öhler)|^ammersin\\b|^dm(\\s|-|$)|^bipa\\b|^müller(\\s+drogerie.*)?$|^bauhaus\\b|^hornbach\\b|^obi\\b|^hagebau|^(lagerhaus|raiffeisen[\\s-]*lagerhaus)\\b|^zgonc\\b|^bellaflora\\b|^dehner\\b|^xxx\\s*lutz|^möbelix\\b|^mömax\\b|^ikea\\b|^jysk\\b|^matratzen\\s*concord|^betten\\s*reiter\\b|^action$|^thomas\\s*philipps|^woolworth\\b|^(tchibo|eduscho)\\b|^tedi\\b|^pepco\\b|^pagro\\b|^libro\\b|^media\\s*markt\\b|^red\\s*zac\\b|^hartlauer\\b|^expert(\\s|$)|^nkd\\b|^kik\\b|^fussl\\b|^takko\\b|^ernsting.?s\\s*family|^c\\s*&\\s*a\\b|^deichmann\\b|^intersport\\b|^hervis\\b|^decathlon\\b|^forstinger\\b|\\bfressnapf\\b|^zoo\\s*(&|und)\\s*co\\b)/iu",
+    "wikidata": [
+        "Q151954",
+        "Q266572",
+        "Q138913"
+    ]
+}
