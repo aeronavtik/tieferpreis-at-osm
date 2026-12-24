@@ -2,7 +2,7 @@
 
 /*
  Постобработка выгрузки OpenStreetMap для карты магазинов tieferpreis.at (запускается в GitHub Actions).
- Копия build.php из aeronavtik/tieferpreis-osm (Германия) с границей Австрии (18.12.2026).
+ Копия build.php из aeronavtik/promolet-de-osm (Германия) с границей Австрии (18.12.2026).
 
  php build.php border border.geojson border-at.geojson
      Из полигонов, выгруженных osmium, оставляет границу Австрии (ISO3166-1=AT) одним объектом — для osmium extract.
