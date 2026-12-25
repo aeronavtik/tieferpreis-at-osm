@@ -1,6 +1,6 @@
-# TieferPreis.at OSM export (Österreich)
+# Promolet.at OSM export (Österreich)
 
-Еженедельная выгрузка из OpenStreetMap для [карты магазинов](https://tieferpreis.at/filialen/) сайта TieferPreis.at: магазины австрийских
+Еженедельная выгрузка из OpenStreetMap для [карты магазинов](https://promolet.at/filialen/) сайта Promolet.at: магазины австрийских
 сетей (список — `chains.json`), торговые центры и ориентиры (вокзалы, автовокзалы, рынки, ратуши, больницы, почта, церкви, музеи).
 
 Раз в неделю, в субботу вечером (запасной запуск — во вторник), GitHub Actions скачивает выгрузку Австрии с [Geofabrik](https://download.geofabrik.de/europe/austria.html), отбирает нужные объекты

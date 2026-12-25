@@ -1,7 +1,7 @@
 <?php
 
 /*
- Постобработка выгрузки OpenStreetMap для карты магазинов tieferpreis.at (запускается в GitHub Actions).
+ Постобработка выгрузки OpenStreetMap для карты магазинов promolet.at (запускается в GitHub Actions).
  Копия build.php из aeronavtik/promolet-de-osm (Германия) с границей Австрии (18.12.2026).
 
  php build.php border border.geojson border-at.geojson
@@ -377,7 +377,7 @@ arsort($missed);
 foreach ($out as $set => $elements) {
     $counts[$set] = count($elements);
     file_put_contents(rtrim($output, '/')."/{$set}.json", json_encode([
-        'generator' => 'TieferPreis OSM export',
+        'generator' => 'Promolet.at OSM export',
         'osm3s' => ['timestamp_osm_base' => $stamp, 'copyright' => 'The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.'],
         'elements' => $elements,
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));

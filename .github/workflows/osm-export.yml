@@ -1,5 +1,5 @@
 # Еженедельная выгрузка магазинов, торговых центров и ориентиров Австрии из OpenStreetMap
-# для карты магазинов tieferpreis.at (копия workflow aeronavtik/promolet-de-osm с данными Австрии, 18.12.2026). Результат публикуется на GitHub Pages:
+# для карты магазинов promolet.at (копия workflow aeronavtik/promolet-de-osm с данными Австрии, 18.12.2026). Результат публикуется на GitHub Pages:
 #   https://<пользователь>.github.io/<репозиторий>/meta.json, food.json, other.json, places.json
 
 name: OSM export
